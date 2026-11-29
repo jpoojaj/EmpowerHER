@@ -7,6 +7,7 @@ import streamlit as st
 from deep_translator import GoogleTranslator
 
 st.set_page_config(page_title="EmpowerHER", page_icon="💜", layout="wide")
+st.markdown("""<style>.stApp::before{content:"";position:fixed;top:0;left:0;right:0;bottom:0;z-index:999990;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='220'><text x='20' y='130' transform='rotate(-24 180 110)' font-family='Arial,sans-serif' font-size='17' font-weight='700' fill='%23808080' fill-opacity='0.15'>Pooja J %C2%B7 jpoojaj.github.io</text></svg>")}</style>""", unsafe_allow_html=True)
 
 MODELS = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-flash-lite-latest"]
 SYSTEM = ("You are EmpowerHER, a warm, practical assistant supporting women. You give clear guidance on "
