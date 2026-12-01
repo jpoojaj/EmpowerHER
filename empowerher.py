@@ -65,7 +65,7 @@ st.markdown("""<style>
 .pjwm{position:fixed;bottom:14px;right:16px;z-index:9999;background:rgba(15,20,36,.82);color:#fff;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.03em;border:1px solid rgba(255,255,255,.25);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
 </style>
 <div class="hero"><h1>💜 EmpowerHER</h1>
-<p>Multilingual AI support for women: legal rights, safety, wellness and career, plus a one-tap SOS location alert. · Built by Pooja J</p></div><div class="pjwm">ProjectKits · For demo purposes only</div>""",
+<p>Multilingual AI support for women: legal rights, safety, wellness and career, plus a one-tap SOS location alert.</p></div><div class="pjwm">ProjectKits · For demo purposes only</div>""",
 unsafe_allow_html=True)
 
 
@@ -208,4 +208,4 @@ with tab_sos:
             st.warning("Add your Twilio details above to send the SMS. Your alert text is ready to copy:")
         st.code(msg)
 
-st.caption("Built by Pooja J with Streamlit, Google Gemini and Twilio.")
+st.caption("Built with Streamlit, Google Gemini and Twilio.")
